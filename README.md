@@ -153,6 +153,7 @@ These collect public data and return it over one API, so you skip per-platform a
 - [Groundsocial](https://groundsocial.dev/?ref=awesome-social-media-data-apis) - REST API and hosted MCP server over 82 platforms (~590 endpoints), responses in each platform's own JSON shapes. Prepaid credits that don't expire, from $1.00 down to $0.40 per 1,000; 100 free credits without a card. Disclosure: mine.
 - [ScrapeCreators](https://scrapecreators.com/) - Public data from TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Reddit, Threads and the big ad libraries. Credit packs that never expire, no rate limits.
 - [SocialCrawl](https://www.socialcrawl.dev/) - Unified social data API, 95 platforms and 806 endpoints ([llms.txt](https://www.socialcrawl.dev/llms.txt), 29 Nov 2026), with cross-platform search, creator discovery and listening. Credit packs in GBP that never expire; 100 free credits.
+- [Visolix API](https://developers.visolix.com/) - Takes a public post link from Instagram, TikTok, YouTube, Facebook, Pinterest, Snapchat or OK.ru and returns the media file URLs. Prepaid balance that doesn't expire, $0.60 per 1,000 requests and $0.80 for YouTube ([pricing](https://developers.visolix.com/#pricing), checked 1 Jan 2027). Disclosure: added by its maker.
 
 ### Single-platform specialists
 
